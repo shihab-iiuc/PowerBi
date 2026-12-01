@@ -1,0 +1,501 @@
+Id,Call Timestamp,Call-Centres City,Channel,City,Customer Name,Reason,Response Time,Response Status,Sentiment,State,Call Duration In Minutes,Csat Score
+CALL-003778,2025-01-01 05:27:55,Mymensingh Call Centre,Inbound Call,Mymensingh,Tania Uddin,Technical Support,7,Near SLA,Positive,Mymensingh,22,5
+CALL-003551,2025-01-01 08:15:25,Khulna Call Centre,Inbound Call,Khulna,Tania Rahman,Complaint,8,Near SLA,Neutral,Khulna,1,3
+CALL-000127,2025-01-01 13:36:24,Rajshahi Call Centre,Outbound Call,Rajshahi,Imran Rahman,Product Information,15,Delayed,Negative,Rajshahi,14,2
+CALL-000255,2025-01-01 16:58:07,Rajshahi Call Centre,Inbound Call,Rajshahi,Jannat Khan,Technical Support,7,Near SLA,Neutral,Rajshahi,23,3
+CALL-001188,2025-01-01 18:47:41,Rangpur Call Centre,Inbound Call,Rangpur,Karim Khan,Billing Question,6,Near SLA,Neutral,Rangpur,16,4
+CALL-000743,2025-01-01 19:37:20,Chattogram Call Centre,Inbound Call,Chattogram,Mim Ahmed,General Inquiry,9,Near SLA,Neutral,Chattogram,2,5
+CALL-001665,2025-01-01 21:10:18,Rangpur Call Centre,Inbound Call,Rangpur,Mahi Ahmed,General Inquiry,3,Within SLA,Neutral,Rangpur,15,4
+CALL-004191,2025-01-01 21:26:15,Mymensingh Call Centre,Inbound Call,Mymensingh,Karim Uddin,Complaint,10,Near SLA,Negative,Mymensingh,24,3
+CALL-001032,2025-01-02 01:36:33,Dhaka Call Centre,Outbound Call,Dhaka,Karim Hossain,Technical Support,7,Near SLA,Negative,Dhaka,20,2
+CALL-002480,2025-01-02 03:58:54,Rangpur Call Centre,Inbound Call,Rangpur,Sadia Khan,General Inquiry,1,Within SLA,Neutral,Rangpur,25,4
+CALL-001761,2025-01-02 08:25:39,Rangpur Call Centre,Inbound Call,Rangpur,Ayesha Akter,Complaint,9,Near SLA,Negative,Rangpur,19,3
+CALL-000537,2025-01-02 09:00:34,Mymensingh Call Centre,Inbound Call,Mymensingh,Jannat Ahmed,Service Cancellation,3,Within SLA,Neutral,Mymensingh,6,4
+CALL-002906,2025-01-03 00:40:11,Sylhet Call Centre,Inbound Call,Sylhet,Nadia Mahmud,Account Access,3,Within SLA,Positive,Sylhet,6,4
+CALL-003683,2025-01-03 02:22:40,Chattogram Call Centre,Inbound Call,Chattogram,Fahim Islam,Refund Request,2,Within SLA,Positive,Chattogram,4,5
+CALL-000797,2025-01-03 06:56:15,Khulna Call Centre,Inbound Call,Khulna,Jannat Islam,Payment Issue,4,Within SLA,Positive,Khulna,13,5
+CALL-002316,2025-01-03 14:24:55,Rangpur Call Centre,Inbound Call,Rangpur,Arif Islam,Service Cancellation,0,Within SLA,Neutral,Rangpur,13,4
+CALL-003134,2025-01-03 16:56:22,Mymensingh Call Centre,Inbound Call,Mymensingh,Tania Kabir,Product Information,3,Within SLA,Neutral,Mymensingh,5,3
+CALL-000092,2025-01-04 03:30:36,Khulna Call Centre,Inbound Call,Khulna,Imran Hossain,Billing Question,8,Near SLA,Neutral,Khulna,12,4
+CALL-004217,2025-01-04 07:21:51,Rajshahi Call Centre,Inbound Call,Rajshahi,Arif Uddin,Product Information,2,Within SLA,Positive,Rajshahi,9,4
+CALL-003676,2025-01-04 08:49:58,Dhaka Call Centre,Inbound Call,Dhaka,Hasan Sarker,Product Information,0,Within SLA,Neutral,Dhaka,2,3
+CALL-002069,2025-01-04 11:56:26,Barishal Call Centre,Outbound Call,Barishal,Hasan Mahmud,General Inquiry,7,Near SLA,Negative,Barishal,17,2
+CALL-003978,2025-01-05 07:13:36,Rangpur Call Centre,Inbound Call,Rangpur,Ayesha Ahmed,Complaint,8,Near SLA,Neutral,Rangpur,13,4
+CALL-001809,2025-01-05 12:31:59,Mymensingh Call Centre,Inbound Call,Mymensingh,Mim Khan,General Inquiry,2,Within SLA,Positive,Mymensingh,9,4
+CALL-002033,2025-01-05 14:28:30,Chattogram Call Centre,Web Chat,Chattogram,Hasan Islam,Refund Request,3,Within SLA,Neutral,Chattogram,9,3
+CALL-002144,2025-01-05 15:58:39,Rangpur Call Centre,Inbound Call,Rangpur,Hasan Chowdhury,Refund Request,11,Delayed,Negative,Rangpur,4,2
+CALL-004689,2025-01-05 21:01:20,Dhaka Call Centre,Inbound Call,Dhaka,Hasan Sarker,Order Status,1,Within SLA,Negative,Dhaka,25,3
+CALL-003355,2025-01-06 03:02:19,Dhaka Call Centre,Outbound Call,Dhaka,Sumaiya Mia,Complaint,8,Near SLA,Neutral,Dhaka,10,3
+CALL-003933,2025-01-06 03:19:05,Chattogram Call Centre,Inbound Call,Chattogram,Tanvir Rahman,Billing Question,12,Delayed,Negative,Chattogram,15,2
+CALL-000859,2025-01-06 04:32:25,Khulna Call Centre,Email,Khulna,Nusrat Kabir,General Inquiry,8,Near SLA,Positive,Khulna,9,5
+CALL-000566,2025-01-06 04:49:55,Sylhet Call Centre,Web Chat,Sylhet,Mahi Kabir,Billing Question,4,Within SLA,Positive,Sylhet,18,5
+CALL-004240,2025-01-06 07:59:56,Khulna Call Centre,Email,Khulna,Imran Chowdhury,Technical Support,17,Delayed,Negative,Khulna,2,3
+CALL-000947,2025-01-06 18:12:42,Dhaka Call Centre,Inbound Call,Dhaka,Farhan Hossain,Complaint,13,Delayed,Negative,Dhaka,26,2
+CALL-000504,2025-01-06 18:34:23,Dhaka Call Centre,Outbound Call,Dhaka,Arif Kabir,Account Access,1,Within SLA,Negative,Dhaka,6,3
+CALL-000605,2025-01-07 03:05:25,Khulna Call Centre,Inbound Call,Khulna,Mahi Sarker,Order Status,4,Within SLA,Neutral,Khulna,7,5
+CALL-004049,2025-01-07 04:13:54,Khulna Call Centre,Inbound Call,Khulna,Tania Mia,General Inquiry,6,Near SLA,Positive,Khulna,31,5
+CALL-002269,2025-01-07 08:32:28,Chattogram Call Centre,Inbound Call,Chattogram,Lamia Rahman,Technical Support,6,Near SLA,Positive,Chattogram,24,5
+CALL-002021,2025-01-07 08:33:59,Dhaka Call Centre,Inbound Call,Dhaka,Jannat Kabir,Billing Question,6,Near SLA,Positive,Dhaka,8,4
+CALL-003790,2025-01-07 13:14:48,Chattogram Call Centre,Inbound Call,Chattogram,Fahim Kabir,Account Access,1,Within SLA,Neutral,Chattogram,5,4
+CALL-001326,2025-01-07 14:47:30,Rangpur Call Centre,Inbound Call,Rangpur,Sadia Hossain,Refund Request,10,Near SLA,Positive,Rangpur,28,5
+CALL-004897,2025-01-07 16:42:06,Chattogram Call Centre,Inbound Call,Chattogram,Rahim Sarker,General Inquiry,11,Delayed,Negative,Chattogram,17,2
+CALL-002130,2025-01-08 00:10:09,Rajshahi Call Centre,Inbound Call,Rajshahi,Karim Islam,Product Information,3,Within SLA,Positive,Rajshahi,9,4
+CALL-001694,2025-01-08 01:46:53,Rajshahi Call Centre,Inbound Call,Rajshahi,Farhan Sarker,Product Information,4,Within SLA,Positive,Rajshahi,6,5
+CALL-001183,2025-01-08 08:33:25,Sylhet Call Centre,Inbound Call,Sylhet,Sumaiya Hossain,Product Information,3,Within SLA,Neutral,Sylhet,5,3
+CALL-002725,2025-01-08 11:48:16,Rangpur Call Centre,Inbound Call,Rangpur,Mim Uddin,Product Information,2,Within SLA,Neutral,Rangpur,14,2
+CALL-000535,2025-01-08 12:19:10,Mymensingh Call Centre,Inbound Call,Mymensingh,Hasan Mia,Account Access,8,Near SLA,Neutral,Mymensingh,3,4
+CALL-003794,2025-01-08 14:46:43,Rangpur Call Centre,Inbound Call,Rangpur,Hasan Sarker,Payment Issue,12,Delayed,Negative,Rangpur,8,2
+CALL-000534,2025-01-08 17:05:26,Barishal Call Centre,Outbound Call,Barishal,Jannat Mia,General Inquiry,3,Within SLA,Positive,Barishal,6,5
+CALL-004445,2025-01-08 22:00:29,Rangpur Call Centre,Web Chat,Rangpur,Tanvir Khan,General Inquiry,4,Within SLA,Neutral,Rangpur,8,5
+CALL-001808,2025-01-09 00:09:17,Barishal Call Centre,Outbound Call,Barishal,Nusrat Khan,Refund Request,4,Within SLA,Negative,Barishal,18,2
+CALL-001627,2025-01-09 03:27:42,Rangpur Call Centre,Inbound Call,Rangpur,Ayesha Islam,Product Information,6,Near SLA,Positive,Rangpur,19,4
+CALL-004330,2025-01-09 16:19:31,Khulna Call Centre,Inbound Call,Khulna,Farhan Kabir,General Inquiry,2,Within SLA,Positive,Khulna,3,4
+CALL-000189,2025-01-09 21:46:38,Chattogram Call Centre,Web Chat,Chattogram,Sadia Sarker,Product Information,4,Within SLA,Positive,Chattogram,14,3
+CALL-002372,2025-01-10 05:39:28,Khulna Call Centre,Outbound Call,Khulna,Nadia Islam,Billing Question,8,Near SLA,Positive,Khulna,7,5
+CALL-002729,2025-01-10 06:15:01,Barishal Call Centre,Inbound Call,Barishal,Hasan Rahman,Complaint,10,Near SLA,Positive,Barishal,15,3
+CALL-000600,2025-01-10 07:08:48,Rajshahi Call Centre,Inbound Call,Rajshahi,Sakib Ahmed,Billing Question,7,Near SLA,Negative,Rajshahi,23,3
+CALL-003796,2025-01-10 07:38:33,Rangpur Call Centre,Inbound Call,Rangpur,Mahi Mahmud,General Inquiry,1,Within SLA,Neutral,Rangpur,12,4
+CALL-004131,2025-01-10 08:46:18,Barishal Call Centre,Web Chat,Barishal,Jannat Sarker,Service Cancellation,1,Within SLA,Negative,Barishal,20,2
+CALL-000275,2025-01-10 09:52:48,Mymensingh Call Centre,Outbound Call,Mymensingh,Arif Sarker,Product Information,6,Near SLA,Neutral,Mymensingh,10,3
+CALL-004905,2025-01-10 10:13:42,Rajshahi Call Centre,Inbound Call,Rajshahi,Jannat Akter,Billing Question,10,Near SLA,Neutral,Rajshahi,9,3
+CALL-003340,2025-01-10 10:57:32,Khulna Call Centre,Web Chat,Khulna,Nusrat Uddin,General Inquiry,3,Within SLA,Positive,Khulna,15,5
+CALL-003004,2025-01-10 17:56:26,Sylhet Call Centre,Outbound Call,Sylhet,Arif Sarker,Payment Issue,0,Within SLA,Neutral,Sylhet,32,4
+CALL-003221,2025-01-11 00:10:45,Rangpur Call Centre,Inbound Call,Rangpur,Ayesha Ahmed,Order Status,3,Within SLA,Negative,Rangpur,23,2
+CALL-004631,2025-01-11 02:05:22,Chattogram Call Centre,Web Chat,Chattogram,Imran Rahman,Product Information,6,Near SLA,Positive,Chattogram,11,4
+CALL-004690,2025-01-11 12:34:05,Sylhet Call Centre,Web Chat,Sylhet,Sakib Akter,Refund Request,3,Within SLA,Neutral,Sylhet,10,5
+CALL-004735,2025-01-12 00:54:52,Chattogram Call Centre,Inbound Call,Chattogram,Mim Kabir,General Inquiry,6,Near SLA,Positive,Chattogram,9,4
+CALL-001415,2025-01-12 00:59:19,Mymensingh Call Centre,Inbound Call,Mymensingh,Karim Kabir,General Inquiry,3,Within SLA,Positive,Mymensingh,6,4
+CALL-003319,2025-01-12 05:47:28,Khulna Call Centre,Email,Khulna,Lamia Khan,Complaint,9,Near SLA,Positive,Khulna,9,5
+CALL-003237,2025-01-12 06:19:41,Chattogram Call Centre,Inbound Call,Chattogram,Lamia Mahmud,Service Cancellation,5,Within SLA,Neutral,Chattogram,29,4
+CALL-003463,2025-01-12 08:44:43,Sylhet Call Centre,Inbound Call,Sylhet,Sadia Sarker,Service Cancellation,5,Within SLA,Neutral,Sylhet,12,5
+CALL-000532,2025-01-12 12:42:41,Barishal Call Centre,Email,Barishal,Fahim Mahmud,General Inquiry,6,Near SLA,Neutral,Barishal,20,3
+CALL-001575,2025-01-12 12:48:50,Rajshahi Call Centre,Inbound Call,Rajshahi,Tania Islam,Account Access,3,Within SLA,Negative,Rajshahi,21,2
+CALL-003451,2025-01-12 14:39:31,Rangpur Call Centre,Web Chat,Rangpur,Hasan Rahman,Order Status,7,Near SLA,Positive,Rangpur,7,4
+CALL-001986,2025-01-12 19:22:34,Sylhet Call Centre,Inbound Call,Sylhet,Jannat Kabir,Refund Request,2,Within SLA,Neutral,Sylhet,18,2
+CALL-000602,2025-01-13 01:47:13,Chattogram Call Centre,Inbound Call,Chattogram,Karim Hossain,Complaint,12,Delayed,Negative,Chattogram,22,1
+CALL-001828,2025-01-13 06:20:22,Khulna Call Centre,Email,Khulna,Karim Uddin,Product Information,17,Delayed,Neutral,Khulna,9,4
+CALL-001121,2025-01-13 09:57:27,Sylhet Call Centre,Inbound Call,Sylhet,Lamia Chowdhury,Payment Issue,3,Within SLA,Positive,Sylhet,12,4
+CALL-002341,2025-01-13 10:36:01,Dhaka Call Centre,Outbound Call,Dhaka,Arif Akter,Payment Issue,2,Within SLA,Positive,Dhaka,14,5
+CALL-000546,2025-01-13 11:53:20,Barishal Call Centre,Inbound Call,Barishal,Arif Uddin,General Inquiry,5,Within SLA,Neutral,Barishal,7,4
+CALL-002802,2025-01-13 17:41:40,Rangpur Call Centre,Email,Rangpur,Nusrat Rahman,General Inquiry,18,Delayed,Positive,Rangpur,3,5
+CALL-003585,2025-01-13 22:04:31,Khulna Call Centre,Inbound Call,Khulna,Rafi Kabir,Complaint,18,Delayed,Negative,Khulna,3,3
+CALL-000294,2025-01-13 22:50:43,Chattogram Call Centre,Inbound Call,Chattogram,Sumaiya Khan,Service Cancellation,4,Within SLA,Positive,Chattogram,8,4
+CALL-003013,2025-01-14 00:28:25,Rajshahi Call Centre,Outbound Call,Rajshahi,Fahim Rahman,Account Access,3,Within SLA,Positive,Rajshahi,23,4
+CALL-002156,2025-01-14 02:37:38,Rajshahi Call Centre,Inbound Call,Rajshahi,Jannat Mahmud,Complaint,16,Delayed,Neutral,Rajshahi,3,3
+CALL-001375,2025-01-14 03:32:44,Dhaka Call Centre,Inbound Call,Dhaka,Nadia Ahmed,Account Access,0,Within SLA,Neutral,Dhaka,17,4
+CALL-003086,2025-01-14 06:38:36,Mymensingh Call Centre,Outbound Call,Mymensingh,Sumaiya Rahman,Service Cancellation,4,Within SLA,Positive,Mymensingh,9,5
+CALL-004177,2025-01-14 11:33:15,Khulna Call Centre,Web Chat,Khulna,Sadia Chowdhury,Complaint,8,Near SLA,Negative,Khulna,6,2
+CALL-004868,2025-01-14 20:11:25,Khulna Call Centre,Web Chat,Khulna,Nusrat Hossain,Account Access,8,Near SLA,Negative,Khulna,10,2
+CALL-002985,2025-01-14 23:14:21,Dhaka Call Centre,Outbound Call,Dhaka,Sumaiya Ahmed,Refund Request,1,Within SLA,Negative,Dhaka,12,2
+CALL-001162,2025-01-15 03:41:09,Dhaka Call Centre,Web Chat,Dhaka,Farhan Akter,Refund Request,7,Near SLA,Positive,Dhaka,35,3
+CALL-003949,2025-01-15 05:20:07,Sylhet Call Centre,Outbound Call,Sylhet,Arif Mahmud,Payment Issue,2,Within SLA,Neutral,Sylhet,22,4
+CALL-003519,2025-01-15 15:38:18,Rajshahi Call Centre,Inbound Call,Rajshahi,Mahi Uddin,Service Cancellation,2,Within SLA,Positive,Rajshahi,11,4
+CALL-001826,2025-01-15 17:01:36,Rajshahi Call Centre,Inbound Call,Rajshahi,Rahim Mahmud,Complaint,12,Delayed,Negative,Rajshahi,7,2
+CALL-002628,2025-01-15 20:46:22,Chattogram Call Centre,Inbound Call,Chattogram,Rahim Hossain,Payment Issue,2,Within SLA,Positive,Chattogram,15,5
+CALL-000123,2025-01-15 20:59:20,Barishal Call Centre,Inbound Call,Barishal,Mahi Kabir,Billing Question,1,Within SLA,Positive,Barishal,6,3
+CALL-000841,2025-01-15 21:24:03,Chattogram Call Centre,Web Chat,Chattogram,Karim Hossain,Billing Question,0,Within SLA,Neutral,Chattogram,11,4
+CALL-002474,2025-01-16 03:28:27,Sylhet Call Centre,Email,Sylhet,Lamia Sarker,Service Cancellation,3,Within SLA,Positive,Sylhet,17,4
+CALL-000942,2025-01-16 13:20:27,Mymensingh Call Centre,Outbound Call,Mymensingh,Sumaiya Khan,Billing Question,2,Within SLA,Neutral,Mymensingh,7,3
+CALL-004327,2025-01-16 20:21:17,Mymensingh Call Centre,Outbound Call,Mymensingh,Hasan Kabir,Complaint,8,Near SLA,Neutral,Mymensingh,3,3
+CALL-003869,2025-01-16 23:18:24,Dhaka Call Centre,Inbound Call,Dhaka,Mim Kabir,Complaint,5,Within SLA,Neutral,Dhaka,21,3
+CALL-004060,2025-01-17 06:39:28,Barishal Call Centre,Inbound Call,Barishal,Imran Khan,Payment Issue,2,Within SLA,Neutral,Barishal,10,3
+CALL-004685,2025-01-17 09:35:53,Sylhet Call Centre,Outbound Call,Sylhet,Rahim Kabir,Payment Issue,4,Within SLA,Positive,Sylhet,26,3
+CALL-000586,2025-01-17 11:21:26,Rajshahi Call Centre,Outbound Call,Rajshahi,Tania Khan,Order Status,2,Within SLA,Positive,Rajshahi,3,3
+CALL-003222,2025-01-17 12:42:07,Chattogram Call Centre,Inbound Call,Chattogram,Sakib Khan,Product Information,4,Within SLA,Positive,Chattogram,13,3
+CALL-003872,2025-01-17 15:13:08,Rangpur Call Centre,Outbound Call,Rangpur,Imran Hossain,Billing Question,9,Near SLA,Negative,Rangpur,10,2
+CALL-002461,2025-01-17 17:01:57,Rajshahi Call Centre,Inbound Call,Rajshahi,Tania Islam,Service Cancellation,8,Near SLA,Positive,Rajshahi,16,4
+CALL-000068,2025-01-17 23:08:09,Khulna Call Centre,Outbound Call,Khulna,Tanvir Rahman,Product Information,4,Within SLA,Neutral,Khulna,10,4
+CALL-004851,2025-01-18 01:02:22,Barishal Call Centre,Inbound Call,Barishal,Mim Uddin,Account Access,8,Near SLA,Positive,Barishal,13,5
+CALL-004759,2025-01-18 02:46:08,Barishal Call Centre,Email,Barishal,Imran Chowdhury,Order Status,5,Within SLA,Neutral,Barishal,15,4
+CALL-003176,2025-01-18 06:04:47,Chattogram Call Centre,Inbound Call,Chattogram,Nusrat Mia,Service Cancellation,13,Delayed,Negative,Chattogram,6,1
+CALL-004351,2025-01-18 08:55:48,Rajshahi Call Centre,Outbound Call,Rajshahi,Sumaiya Khan,Complaint,2,Within SLA,Neutral,Rajshahi,5,4
+CALL-002082,2025-01-18 12:42:22,Chattogram Call Centre,Web Chat,Chattogram,Farhan Mia,General Inquiry,1,Within SLA,Negative,Chattogram,3,2
+CALL-001925,2025-01-18 15:21:42,Sylhet Call Centre,Inbound Call,Sylhet,Tania Hossain,General Inquiry,7,Near SLA,Negative,Sylhet,21,1
+CALL-003318,2025-01-18 22:55:30,Khulna Call Centre,Outbound Call,Khulna,Hasan Hossain,Complaint,4,Within SLA,Negative,Khulna,9,2
+CALL-004197,2025-01-19 00:50:42,Dhaka Call Centre,Outbound Call,Dhaka,Mim Kabir,Service Cancellation,1,Within SLA,Positive,Dhaka,4,4
+CALL-000988,2025-01-19 22:12:36,Khulna Call Centre,Inbound Call,Khulna,Hasan Hossain,Complaint,6,Near SLA,Positive,Khulna,11,5
+CALL-003583,2025-01-20 02:15:29,Sylhet Call Centre,Outbound Call,Sylhet,Mim Kabir,Technical Support,13,Delayed,Negative,Sylhet,19,2
+CALL-002247,2025-01-20 04:11:11,Khulna Call Centre,Inbound Call,Khulna,Arif Kabir,General Inquiry,8,Near SLA,Positive,Khulna,6,5
+CALL-003464,2025-01-20 07:25:21,Mymensingh Call Centre,Email,Mymensingh,Tanvir Akter,Order Status,8,Near SLA,Negative,Mymensingh,17,2
+CALL-003324,2025-01-20 14:23:59,Chattogram Call Centre,Inbound Call,Chattogram,Tania Islam,Billing Question,6,Near SLA,Neutral,Chattogram,8,3
+CALL-001006,2025-01-20 22:25:20,Barishal Call Centre,Inbound Call,Barishal,Jannat Khan,Account Access,3,Within SLA,Positive,Barishal,12,4
+CALL-004978,2025-01-20 22:35:07,Dhaka Call Centre,Web Chat,Dhaka,Nusrat Akter,Account Access,8,Near SLA,Neutral,Dhaka,17,2
+CALL-003928,2025-01-20 23:29:59,Chattogram Call Centre,Inbound Call,Chattogram,Jannat Rahman,Order Status,4,Within SLA,Positive,Chattogram,12,4
+CALL-001748,2025-01-21 01:14:25,Khulna Call Centre,Outbound Call,Khulna,Mim Sarker,Refund Request,4,Within SLA,Positive,Khulna,5,5
+CALL-000632,2025-01-21 05:33:34,Rajshahi Call Centre,Inbound Call,Rajshahi,Mahi Ahmed,Product Information,2,Within SLA,Neutral,Rajshahi,18,4
+CALL-003143,2025-01-21 18:24:51,Rajshahi Call Centre,Inbound Call,Rajshahi,Farhan Sarker,Payment Issue,7,Near SLA,Positive,Rajshahi,9,3
+CALL-001465,2025-01-21 21:31:08,Khulna Call Centre,Inbound Call,Khulna,Rahim Mahmud,Product Information,7,Near SLA,Neutral,Khulna,6,4
+CALL-002660,2025-01-21 21:36:48,Sylhet Call Centre,Inbound Call,Sylhet,Sakib Sarker,Technical Support,5,Within SLA,Positive,Sylhet,17,4
+CALL-000082,2025-01-22 15:42:08,Khulna Call Centre,Inbound Call,Khulna,Karim Akter,Product Information,8,Near SLA,Positive,Khulna,21,4
+CALL-004121,2025-01-22 20:40:06,Rajshahi Call Centre,Email,Rajshahi,Lamia Akter,General Inquiry,16,Delayed,Neutral,Rajshahi,2,3
+CALL-001131,2025-01-23 02:45:05,Rangpur Call Centre,Inbound Call,Rangpur,Lamia Rahman,Order Status,3,Within SLA,Neutral,Rangpur,3,4
+CALL-002829,2025-01-23 03:16:24,Chattogram Call Centre,Inbound Call,Chattogram,Nadia Akter,Order Status,8,Near SLA,Negative,Chattogram,10,3
+CALL-002521,2025-01-23 10:59:29,Sylhet Call Centre,Outbound Call,Sylhet,Nadia Islam,Product Information,5,Within SLA,Positive,Sylhet,10,5
+CALL-002537,2025-01-23 12:47:10,Mymensingh Call Centre,Web Chat,Mymensingh,Fahim Kabir,Product Information,4,Within SLA,Negative,Mymensingh,17,2
+CALL-002440,2025-01-23 13:02:43,Rajshahi Call Centre,Outbound Call,Rajshahi,Sakib Ahmed,Complaint,5,Within SLA,Neutral,Rajshahi,30,3
+CALL-002154,2025-01-23 13:40:13,Khulna Call Centre,Inbound Call,Khulna,Farhan Uddin,General Inquiry,3,Within SLA,Neutral,Khulna,6,4
+CALL-000245,2025-01-23 14:48:29,Sylhet Call Centre,Email,Sylhet,Lamia Sarker,Account Access,12,Delayed,Negative,Sylhet,6,3
+CALL-002612,2025-01-23 16:40:26,Sylhet Call Centre,Inbound Call,Sylhet,Farhan Chowdhury,Technical Support,8,Near SLA,Negative,Sylhet,3,2
+CALL-002806,2025-01-23 16:59:37,Mymensingh Call Centre,Inbound Call,Mymensingh,Nadia Khan,Account Access,1,Within SLA,Positive,Mymensingh,2,4
+CALL-001692,2025-01-23 17:02:45,Rangpur Call Centre,Outbound Call,Rangpur,Nadia Mahmud,Product Information,5,Within SLA,Neutral,Rangpur,3,2
+CALL-000426,2025-01-23 22:58:29,Rajshahi Call Centre,Inbound Call,Rajshahi,Arif Kabir,Complaint,7,Near SLA,Negative,Rajshahi,11,2
+CALL-000485,2025-01-24 00:32:53,Sylhet Call Centre,Inbound Call,Sylhet,Imran Chowdhury,Technical Support,8,Near SLA,Positive,Sylhet,5,4
+CALL-002505,2025-01-24 01:33:45,Rangpur Call Centre,Inbound Call,Rangpur,Fahim Kabir,Technical Support,30,Delayed,Positive,Rangpur,5,5
+CALL-001534,2025-01-24 04:12:04,Rangpur Call Centre,Email,Rangpur,Nusrat Rahman,Technical Support,24,Delayed,Neutral,Rangpur,21,3
+CALL-001930,2025-01-24 13:30:48,Mymensingh Call Centre,Inbound Call,Mymensingh,Ayesha Sarker,Service Cancellation,1,Within SLA,Neutral,Mymensingh,22,3
+CALL-003243,2025-01-24 20:42:54,Rangpur Call Centre,Inbound Call,Rangpur,Mim Kabir,Complaint,12,Delayed,Negative,Rangpur,12,2
+CALL-002852,2025-01-25 03:30:13,Rangpur Call Centre,Email,Rangpur,Hasan Hossain,Account Access,21,Delayed,Negative,Rangpur,14,2
+CALL-002617,2025-01-25 04:36:52,Barishal Call Centre,Web Chat,Barishal,Sadia Kabir,General Inquiry,12,Delayed,Positive,Barishal,24,4
+CALL-004778,2025-01-25 09:42:22,Chattogram Call Centre,Web Chat,Chattogram,Karim Hossain,Service Cancellation,7,Near SLA,Neutral,Chattogram,12,4
+CALL-004947,2025-01-25 18:58:32,Chattogram Call Centre,Inbound Call,Chattogram,Arif Sarker,Account Access,8,Near SLA,Neutral,Chattogram,14,3
+CALL-001377,2025-01-25 22:49:08,Rangpur Call Centre,Inbound Call,Rangpur,Rafi Mahmud,Billing Question,18,Delayed,Neutral,Rangpur,7,5
+CALL-004932,2025-01-26 07:52:50,Mymensingh Call Centre,Outbound Call,Mymensingh,Mim Ahmed,Payment Issue,8,Near SLA,Neutral,Mymensingh,10,3
+CALL-004955,2025-01-26 09:54:50,Chattogram Call Centre,Outbound Call,Chattogram,Karim Hossain,Refund Request,6,Near SLA,Neutral,Chattogram,20,3
+CALL-000897,2025-01-26 18:08:20,Sylhet Call Centre,Web Chat,Sylhet,Arif Mia,Payment Issue,4,Within SLA,Positive,Sylhet,15,4
+CALL-000235,2025-01-26 20:50:00,Chattogram Call Centre,Email,Chattogram,Imran Sarker,Order Status,6,Near SLA,Neutral,Chattogram,11,4
+CALL-001475,2025-01-26 23:31:42,Khulna Call Centre,Outbound Call,Khulna,Sumaiya Ahmed,Order Status,6,Near SLA,Neutral,Khulna,13,3
+CALL-004841,2025-01-27 01:06:37,Khulna Call Centre,Outbound Call,Khulna,Nusrat Kabir,Product Information,1,Within SLA,Neutral,Khulna,8,4
+CALL-003582,2025-01-27 02:02:02,Barishal Call Centre,Outbound Call,Barishal,Fahim Mahmud,Complaint,18,Delayed,Negative,Barishal,19,1
+CALL-000815,2025-01-27 08:19:20,Chattogram Call Centre,Email,Chattogram,Imran Mia,Billing Question,8,Near SLA,Neutral,Chattogram,23,3
+CALL-003938,2025-01-27 08:26:27,Sylhet Call Centre,Outbound Call,Sylhet,Jannat Uddin,Refund Request,1,Within SLA,Positive,Sylhet,6,3
+CALL-000637,2025-01-27 11:43:47,Khulna Call Centre,Outbound Call,Khulna,Hasan Mahmud,Billing Question,4,Within SLA,Neutral,Khulna,15,2
+CALL-000790,2025-01-27 19:42:16,Rangpur Call Centre,Inbound Call,Rangpur,Mahi Kabir,Service Cancellation,0,Within SLA,Positive,Rangpur,21,5
+CALL-002659,2025-01-27 20:38:08,Mymensingh Call Centre,Inbound Call,Mymensingh,Imran Chowdhury,Billing Question,6,Near SLA,Negative,Mymensingh,2,2
+CALL-003213,2025-01-27 21:08:43,Barishal Call Centre,Inbound Call,Barishal,Tania Mahmud,Complaint,9,Near SLA,Positive,Barishal,8,4
+CALL-004833,2025-01-27 23:50:14,Khulna Call Centre,Inbound Call,Khulna,Ayesha Rahman,Billing Question,12,Delayed,Negative,Khulna,26,1
+CALL-002113,2025-01-28 01:56:07,Dhaka Call Centre,Inbound Call,Dhaka,Karim Kabir,Technical Support,18,Delayed,Neutral,Dhaka,5,3
+CALL-002560,2025-01-28 08:39:59,Khulna Call Centre,Inbound Call,Khulna,Tania Kabir,Account Access,17,Delayed,Neutral,Khulna,25,3
+CALL-002168,2025-01-28 09:23:30,Dhaka Call Centre,Inbound Call,Dhaka,Nusrat Uddin,Technical Support,9,Near SLA,Positive,Dhaka,10,4
+CALL-000907,2025-01-28 11:12:19,Mymensingh Call Centre,Outbound Call,Mymensingh,Sadia Kabir,Product Information,1,Within SLA,Positive,Mymensingh,9,4
+CALL-001142,2025-01-28 13:45:57,Dhaka Call Centre,Outbound Call,Dhaka,Farhan Uddin,Order Status,9,Near SLA,Negative,Dhaka,36,4
+CALL-004182,2025-01-28 21:16:21,Barishal Call Centre,Email,Barishal,Arif Sarker,Account Access,18,Delayed,Neutral,Barishal,27,3
+CALL-000054,2025-01-29 02:33:08,Barishal Call Centre,Inbound Call,Barishal,Mim Mahmud,General Inquiry,5,Within SLA,Positive,Barishal,29,4
+CALL-002354,2025-01-29 06:24:26,Rangpur Call Centre,Inbound Call,Rangpur,Nadia Uddin,Complaint,14,Delayed,Negative,Rangpur,26,2
+CALL-001079,2025-01-29 09:35:52,Dhaka Call Centre,Inbound Call,Dhaka,Sumaiya Mia,Technical Support,4,Within SLA,Neutral,Dhaka,17,4
+CALL-004969,2025-01-29 12:38:42,Sylhet Call Centre,Inbound Call,Sylhet,Rafi Khan,Refund Request,5,Within SLA,Positive,Sylhet,11,5
+CALL-002348,2025-01-29 15:29:28,Barishal Call Centre,Inbound Call,Barishal,Farhan Islam,Account Access,7,Near SLA,Positive,Barishal,27,5
+CALL-000229,2025-01-29 18:06:53,Rajshahi Call Centre,Email,Rajshahi,Ayesha Kabir,Complaint,17,Delayed,Neutral,Rajshahi,1,3
+CALL-000530,2025-01-29 23:29:31,Sylhet Call Centre,Inbound Call,Sylhet,Sadia Sarker,Billing Question,0,Within SLA,Neutral,Sylhet,10,4
+CALL-004022,2025-01-31 00:08:56,Khulna Call Centre,Inbound Call,Khulna,Sumaiya Hossain,General Inquiry,3,Within SLA,Positive,Khulna,5,5
+CALL-000717,2025-01-31 01:31:20,Dhaka Call Centre,Inbound Call,Dhaka,Rahim Chowdhury,Payment Issue,1,Within SLA,Positive,Dhaka,11,4
+CALL-003323,2025-01-31 04:16:51,Dhaka Call Centre,Inbound Call,Dhaka,Tanvir Khan,Payment Issue,5,Within SLA,Positive,Dhaka,3,5
+CALL-001412,2025-01-31 04:44:49,Mymensingh Call Centre,Inbound Call,Mymensingh,Hasan Mahmud,Service Cancellation,7,Near SLA,Positive,Mymensingh,37,4
+CALL-003112,2025-01-31 06:36:44,Rangpur Call Centre,Outbound Call,Rangpur,Mahi Khan,Product Information,5,Within SLA,Neutral,Rangpur,5,3
+CALL-000116,2025-01-31 10:45:08,Chattogram Call Centre,Inbound Call,Chattogram,Sakib Rahman,Complaint,7,Near SLA,Positive,Chattogram,13,4
+CALL-003921,2025-01-31 13:18:49,Barishal Call Centre,Inbound Call,Barishal,Tanvir Rahman,Payment Issue,0,Within SLA,Positive,Barishal,4,5
+CALL-000734,2025-01-31 13:25:28,Rajshahi Call Centre,Inbound Call,Rajshahi,Rafi Chowdhury,Technical Support,10,Near SLA,Positive,Rajshahi,11,5
+CALL-000935,2025-01-31 21:04:27,Barishal Call Centre,Inbound Call,Barishal,Lamia Kabir,Product Information,4,Within SLA,Positive,Barishal,8,5
+CALL-000076,2025-01-31 21:39:55,Mymensingh Call Centre,Inbound Call,Mymensingh,Hasan Hossain,Refund Request,4,Within SLA,Positive,Mymensingh,13,5
+CALL-004811,2025-02-01 00:46:46,Dhaka Call Centre,Inbound Call,Dhaka,Imran Sarker,Payment Issue,5,Within SLA,Negative,Dhaka,4,3
+CALL-001514,2025-02-01 00:55:19,Barishal Call Centre,Inbound Call,Barishal,Sadia Sarker,Account Access,11,Delayed,Neutral,Barishal,13,4
+CALL-001105,2025-02-01 03:34:36,Khulna Call Centre,Inbound Call,Khulna,Nusrat Uddin,Order Status,3,Within SLA,Positive,Khulna,24,4
+CALL-001856,2025-02-01 12:04:24,Mymensingh Call Centre,Email,Mymensingh,Tanvir Akter,Order Status,9,Near SLA,Neutral,Mymensingh,17,4
+CALL-003353,2025-02-01 13:13:36,Sylhet Call Centre,Inbound Call,Sylhet,Mim Uddin,Service Cancellation,1,Within SLA,Neutral,Sylhet,5,4
+CALL-003947,2025-02-01 21:17:43,Rangpur Call Centre,Inbound Call,Rangpur,Farhan Kabir,Service Cancellation,4,Within SLA,Neutral,Rangpur,14,3
+CALL-000792,2025-02-01 23:40:42,Chattogram Call Centre,Inbound Call,Chattogram,Sadia Uddin,Technical Support,17,Delayed,Positive,Chattogram,7,3
+CALL-002273,2025-02-02 02:32:19,Chattogram Call Centre,Outbound Call,Chattogram,Fahim Ahmed,Refund Request,7,Near SLA,Negative,Chattogram,9,2
+CALL-003159,2025-02-02 11:06:42,Dhaka Call Centre,Inbound Call,Dhaka,Mahi Mahmud,Refund Request,3,Within SLA,Positive,Dhaka,5,4
+CALL-002772,2025-02-02 16:58:16,Barishal Call Centre,Web Chat,Barishal,Nusrat Islam,Billing Question,12,Delayed,Neutral,Barishal,12,4
+CALL-003989,2025-02-02 21:47:16,Rangpur Call Centre,Email,Rangpur,Lamia Mahmud,Billing Question,24,Delayed,Neutral,Rangpur,21,4
+CALL-004612,2025-02-02 22:03:00,Rajshahi Call Centre,Inbound Call,Rajshahi,Tanvir Mahmud,Payment Issue,2,Within SLA,Positive,Rajshahi,17,5
+CALL-002613,2025-02-02 22:11:04,Rajshahi Call Centre,Web Chat,Rajshahi,Tanvir Khan,Payment Issue,3,Within SLA,Positive,Rajshahi,17,3
+CALL-004544,2025-02-02 22:37:54,Chattogram Call Centre,Inbound Call,Chattogram,Sumaiya Sarker,General Inquiry,9,Near SLA,Neutral,Chattogram,20,3
+CALL-002627,2025-02-03 00:49:50,Chattogram Call Centre,Inbound Call,Chattogram,Ayesha Mahmud,Payment Issue,10,Near SLA,Positive,Chattogram,5,5
+CALL-002797,2025-02-03 10:01:36,Sylhet Call Centre,Web Chat,Sylhet,Mim Mahmud,Billing Question,9,Near SLA,Negative,Sylhet,16,2
+CALL-002787,2025-02-03 10:08:18,Mymensingh Call Centre,Inbound Call,Mymensingh,Jannat Ahmed,Complaint,8,Near SLA,Positive,Mymensingh,18,4
+CALL-004148,2025-02-03 11:26:11,Rajshahi Call Centre,Inbound Call,Rajshahi,Imran Chowdhury,Service Cancellation,1,Within SLA,Positive,Rajshahi,10,5
+CALL-003546,2025-02-03 11:27:58,Rajshahi Call Centre,Email,Rajshahi,Rahim Hossain,Service Cancellation,14,Delayed,Neutral,Rajshahi,22,3
+CALL-000576,2025-02-03 13:43:23,Rangpur Call Centre,Inbound Call,Rangpur,Rafi Kabir,Order Status,8,Near SLA,Negative,Rangpur,24,1
+CALL-004974,2025-02-03 13:51:32,Sylhet Call Centre,Inbound Call,Sylhet,Farhan Sarker,Account Access,7,Near SLA,Positive,Sylhet,2,4
+CALL-000230,2025-02-03 15:36:00,Mymensingh Call Centre,Outbound Call,Mymensingh,Sumaiya Akter,General Inquiry,5,Within SLA,Neutral,Mymensingh,13,4
+CALL-002388,2025-02-04 00:09:59,Barishal Call Centre,Inbound Call,Barishal,Farhan Kabir,Service Cancellation,5,Within SLA,Positive,Barishal,19,5
+CALL-001198,2025-02-04 08:00:22,Rangpur Call Centre,Web Chat,Rangpur,Mim Mia,Account Access,3,Within SLA,Neutral,Rangpur,7,4
+CALL-004649,2025-02-04 10:33:25,Chattogram Call Centre,Inbound Call,Chattogram,Sakib Ahmed,Technical Support,10,Near SLA,Neutral,Chattogram,14,4
+CALL-000704,2025-02-04 10:44:02,Dhaka Call Centre,Web Chat,Dhaka,Fahim Hossain,Billing Question,0,Within SLA,Positive,Dhaka,11,5
+CALL-000726,2025-02-04 14:24:35,Barishal Call Centre,Outbound Call,Barishal,Fahim Ahmed,Refund Request,7,Near SLA,Neutral,Barishal,4,4
+CALL-003764,2025-02-05 01:17:11,Mymensingh Call Centre,Inbound Call,Mymensingh,Sakib Khan,Payment Issue,5,Within SLA,Positive,Mymensingh,17,3
+CALL-004557,2025-02-05 02:35:49,Barishal Call Centre,Inbound Call,Barishal,Rafi Khan,Complaint,5,Within SLA,Neutral,Barishal,5,3
+CALL-002689,2025-02-05 04:31:07,Rajshahi Call Centre,Inbound Call,Rajshahi,Jannat Akter,Refund Request,7,Near SLA,Positive,Rajshahi,10,4
+CALL-002485,2025-02-05 15:51:31,Rajshahi Call Centre,Web Chat,Rajshahi,Nadia Akter,Technical Support,10,Near SLA,Negative,Rajshahi,5,4
+CALL-001284,2025-02-05 19:30:35,Barishal Call Centre,Inbound Call,Barishal,Hasan Uddin,Technical Support,6,Near SLA,Negative,Barishal,1,2
+CALL-004294,2025-02-05 21:16:21,Sylhet Call Centre,Inbound Call,Sylhet,Sadia Hossain,Product Information,4,Within SLA,Neutral,Sylhet,24,4
+CALL-002987,2025-02-06 02:33:32,Khulna Call Centre,Inbound Call,Khulna,Jannat Rahman,Complaint,12,Delayed,Negative,Khulna,5,3
+CALL-002727,2025-02-06 03:29:11,Barishal Call Centre,Inbound Call,Barishal,Mahi Islam,Technical Support,4,Within SLA,Neutral,Barishal,7,4
+CALL-001166,2025-02-06 04:09:14,Sylhet Call Centre,Inbound Call,Sylhet,Mahi Ahmed,Service Cancellation,8,Near SLA,Neutral,Sylhet,9,3
+CALL-003922,2025-02-06 06:20:11,Barishal Call Centre,Inbound Call,Barishal,Sumaiya Sarker,Complaint,6,Near SLA,Positive,Barishal,13,4
+CALL-001794,2025-02-06 07:42:25,Mymensingh Call Centre,Inbound Call,Mymensingh,Farhan Islam,Order Status,3,Within SLA,Neutral,Mymensingh,25,3
+CALL-004948,2025-02-06 09:25:11,Mymensingh Call Centre,Inbound Call,Mymensingh,Jannat Rahman,Order Status,5,Within SLA,Neutral,Mymensingh,11,3
+CALL-002404,2025-02-06 11:31:22,Mymensingh Call Centre,Email,Mymensingh,Rahim Mahmud,Refund Request,14,Delayed,Negative,Mymensingh,2,1
+CALL-000531,2025-02-06 18:43:45,Sylhet Call Centre,Outbound Call,Sylhet,Tanvir Islam,Account Access,7,Near SLA,Negative,Sylhet,5,3
+CALL-002712,2025-02-06 20:39:50,Rangpur Call Centre,Email,Rangpur,Sumaiya Ahmed,General Inquiry,9,Near SLA,Neutral,Rangpur,7,3
+CALL-002407,2025-02-07 03:40:16,Mymensingh Call Centre,Inbound Call,Mymensingh,Ayesha Kabir,Order Status,10,Near SLA,Neutral,Mymensingh,3,4
+CALL-003763,2025-02-07 04:28:03,Barishal Call Centre,Inbound Call,Barishal,Tania Hossain,Order Status,11,Delayed,Neutral,Barishal,4,4
+CALL-002109,2025-02-07 08:57:08,Mymensingh Call Centre,Inbound Call,Mymensingh,Ayesha Ahmed,Order Status,7,Near SLA,Positive,Mymensingh,16,5
+CALL-002639,2025-02-07 16:46:21,Chattogram Call Centre,Inbound Call,Chattogram,Sakib Kabir,Service Cancellation,7,Near SLA,Neutral,Chattogram,4,3
+CALL-000766,2025-02-07 18:55:08,Rajshahi Call Centre,Inbound Call,Rajshahi,Nadia Khan,Order Status,3,Within SLA,Neutral,Rajshahi,21,4
+CALL-001733,2025-02-07 19:20:02,Mymensingh Call Centre,Web Chat,Mymensingh,Rafi Islam,Technical Support,15,Delayed,Negative,Mymensingh,6,3
+CALL-003119,2025-02-07 20:23:29,Rajshahi Call Centre,Outbound Call,Rajshahi,Lamia Islam,Product Information,5,Within SLA,Positive,Rajshahi,26,5
+CALL-003855,2025-02-08 00:18:41,Dhaka Call Centre,Inbound Call,Dhaka,Karim Mahmud,Account Access,1,Within SLA,Negative,Dhaka,12,3
+CALL-004536,2025-02-08 11:41:55,Sylhet Call Centre,Inbound Call,Sylhet,Tanvir Rahman,Service Cancellation,0,Within SLA,Positive,Sylhet,10,4
+CALL-000194,2025-02-08 13:17:48,Chattogram Call Centre,Inbound Call,Chattogram,Sakib Sarker,Product Information,3,Within SLA,Positive,Chattogram,3,4
+CALL-003109,2025-02-08 16:17:41,Barishal Call Centre,Web Chat,Barishal,Hasan Kabir,Refund Request,0,Within SLA,Negative,Barishal,12,4
+CALL-000024,2025-02-08 17:06:09,Dhaka Call Centre,Email,Dhaka,Tanvir Akter,Order Status,17,Delayed,Neutral,Dhaka,19,4
+CALL-000111,2025-02-08 23:10:12,Rangpur Call Centre,Inbound Call,Rangpur,Sakib Akter,Account Access,2,Within SLA,Neutral,Rangpur,9,4
+CALL-000730,2025-02-09 00:02:00,Khulna Call Centre,Outbound Call,Khulna,Nadia Khan,Payment Issue,9,Near SLA,Negative,Khulna,18,1
+CALL-000575,2025-02-09 02:46:09,Khulna Call Centre,Inbound Call,Khulna,Arif Islam,Service Cancellation,7,Near SLA,Negative,Khulna,17,2
+CALL-000064,2025-02-09 04:22:37,Chattogram Call Centre,Web Chat,Chattogram,Sadia Kabir,Order Status,7,Near SLA,Neutral,Chattogram,7,3
+CALL-004874,2025-02-09 05:14:05,Sylhet Call Centre,Inbound Call,Sylhet,Tania Sarker,Account Access,3,Within SLA,Positive,Sylhet,11,3
+CALL-001945,2025-02-09 07:04:09,Dhaka Call Centre,Inbound Call,Dhaka,Sumaiya Uddin,Account Access,6,Near SLA,Neutral,Dhaka,1,4
+CALL-001941,2025-02-09 17:43:02,Sylhet Call Centre,Email,Sylhet,Nadia Mia,Account Access,16,Delayed,Positive,Sylhet,2,4
+CALL-000456,2025-02-09 22:42:36,Barishal Call Centre,Inbound Call,Barishal,Arif Uddin,Product Information,6,Near SLA,Positive,Barishal,7,4
+CALL-004117,2025-02-10 00:10:53,Khulna Call Centre,Web Chat,Khulna,Lamia Khan,Service Cancellation,0,Within SLA,Neutral,Khulna,9,3
+CALL-003073,2025-02-10 11:16:45,Sylhet Call Centre,Inbound Call,Sylhet,Sakib Chowdhury,Product Information,1,Within SLA,Neutral,Sylhet,2,2
+CALL-000551,2025-02-10 13:05:57,Mymensingh Call Centre,Outbound Call,Mymensingh,Karim Kabir,Service Cancellation,3,Within SLA,Positive,Mymensingh,11,4
+CALL-001711,2025-02-10 19:38:57,Mymensingh Call Centre,Outbound Call,Mymensingh,Jannat Mia,Payment Issue,10,Near SLA,Positive,Mymensingh,3,4
+CALL-004857,2025-02-10 20:30:01,Mymensingh Call Centre,Outbound Call,Mymensingh,Lamia Uddin,Complaint,15,Delayed,Negative,Mymensingh,19,2
+CALL-000093,2025-02-11 11:45:02,Khulna Call Centre,Outbound Call,Khulna,Lamia Ahmed,Technical Support,2,Within SLA,Positive,Khulna,6,4
+CALL-002128,2025-02-11 15:21:46,Khulna Call Centre,Inbound Call,Khulna,Rahim Uddin,Technical Support,16,Delayed,Negative,Khulna,24,3
+CALL-001364,2025-02-11 18:42:16,Dhaka Call Centre,Inbound Call,Dhaka,Mim Ahmed,Payment Issue,2,Within SLA,Neutral,Dhaka,5,4
+CALL-000341,2025-02-11 19:30:00,Dhaka Call Centre,Inbound Call,Dhaka,Tanvir Kabir,Product Information,1,Within SLA,Neutral,Dhaka,1,3
+CALL-000621,2025-02-11 19:30:10,Mymensingh Call Centre,Inbound Call,Mymensingh,Fahim Uddin,Service Cancellation,3,Within SLA,Neutral,Mymensingh,1,3
+CALL-004216,2025-02-11 23:07:34,Dhaka Call Centre,Inbound Call,Dhaka,Sadia Sarker,Service Cancellation,4,Within SLA,Positive,Dhaka,11,4
+CALL-004925,2025-02-12 03:36:11,Chattogram Call Centre,Email,Chattogram,Imran Mahmud,Order Status,6,Near SLA,Neutral,Chattogram,7,4
+CALL-002724,2025-02-12 05:00:04,Barishal Call Centre,Web Chat,Barishal,Farhan Kabir,Order Status,15,Delayed,Negative,Barishal,9,3
+CALL-003758,2025-02-12 06:16:27,Khulna Call Centre,Email,Khulna,Tania Akter,Order Status,16,Delayed,Neutral,Khulna,7,3
+CALL-004296,2025-02-12 12:04:37,Mymensingh Call Centre,Web Chat,Mymensingh,Karim Rahman,General Inquiry,7,Near SLA,Negative,Mymensingh,13,3
+CALL-004789,2025-02-12 13:50:21,Rangpur Call Centre,Inbound Call,Rangpur,Nadia Rahman,Product Information,10,Near SLA,Negative,Rangpur,12,2
+CALL-001410,2025-02-12 14:34:22,Sylhet Call Centre,Inbound Call,Sylhet,Mahi Mahmud,General Inquiry,1,Within SLA,Positive,Sylhet,3,4
+CALL-004673,2025-02-12 15:18:29,Chattogram Call Centre,Outbound Call,Chattogram,Sadia Mahmud,General Inquiry,2,Within SLA,Positive,Chattogram,12,4
+CALL-004919,2025-02-12 16:43:44,Rajshahi Call Centre,Inbound Call,Rajshahi,Nadia Islam,Refund Request,5,Within SLA,Positive,Rajshahi,8,3
+CALL-000659,2025-02-12 17:55:05,Mymensingh Call Centre,Web Chat,Mymensingh,Rahim Ahmed,Service Cancellation,3,Within SLA,Positive,Mymensingh,6,4
+CALL-000587,2025-02-12 18:39:21,Rajshahi Call Centre,Outbound Call,Rajshahi,Sumaiya Islam,Complaint,9,Near SLA,Neutral,Rajshahi,24,3
+CALL-002968,2025-02-12 18:42:56,Barishal Call Centre,Web Chat,Barishal,Mim Chowdhury,Refund Request,5,Within SLA,Neutral,Barishal,8,5
+CALL-000615,2025-02-12 19:36:31,Mymensingh Call Centre,Inbound Call,Mymensingh,Tania Rahman,Product Information,2,Within SLA,Positive,Mymensingh,9,5
+CALL-001200,2025-02-12 22:10:54,Rangpur Call Centre,Outbound Call,Rangpur,Karim Kabir,Technical Support,11,Delayed,Neutral,Rangpur,26,4
+CALL-000753,2025-02-13 07:13:16,Sylhet Call Centre,Inbound Call,Sylhet,Sumaiya Khan,Billing Question,9,Near SLA,Neutral,Sylhet,2,3
+CALL-001790,2025-02-13 09:59:58,Mymensingh Call Centre,Outbound Call,Mymensingh,Rafi Mia,Account Access,4,Within SLA,Positive,Mymensingh,2,5
+CALL-001333,2025-02-13 11:52:54,Mymensingh Call Centre,Outbound Call,Mymensingh,Rahim Chowdhury,General Inquiry,12,Delayed,Neutral,Mymensingh,3,3
+CALL-004534,2025-02-13 13:50:56,Mymensingh Call Centre,Web Chat,Mymensingh,Rafi Khan,Payment Issue,5,Within SLA,Negative,Mymensingh,6,2
+CALL-003184,2025-02-13 20:29:23,Dhaka Call Centre,Outbound Call,Dhaka,Lamia Hossain,Product Information,12,Delayed,Negative,Dhaka,11,2
+CALL-003337,2025-02-14 03:45:44,Chattogram Call Centre,Inbound Call,Chattogram,Farhan Ahmed,Service Cancellation,8,Near SLA,Positive,Chattogram,26,5
+CALL-001973,2025-02-14 07:27:13,Rajshahi Call Centre,Inbound Call,Rajshahi,Karim Uddin,Payment Issue,8,Near SLA,Neutral,Rajshahi,7,3
+CALL-004307,2025-02-14 07:55:21,Khulna Call Centre,Email,Khulna,Mim Mia,Complaint,21,Delayed,Negative,Khulna,20,2
+CALL-002506,2025-02-14 08:42:58,Mymensingh Call Centre,Inbound Call,Mymensingh,Farhan Mahmud,Technical Support,5,Within SLA,Positive,Mymensingh,3,5
+CALL-004438,2025-02-14 09:04:02,Khulna Call Centre,Inbound Call,Khulna,Nusrat Chowdhury,Service Cancellation,4,Within SLA,Positive,Khulna,1,4
+CALL-003619,2025-02-14 18:34:12,Rajshahi Call Centre,Inbound Call,Rajshahi,Tanvir Hossain,Payment Issue,9,Near SLA,Neutral,Rajshahi,4,4
+CALL-001863,2025-02-14 20:35:54,Rangpur Call Centre,Email,Rangpur,Mim Hossain,Product Information,16,Delayed,Neutral,Rangpur,11,2
+CALL-004998,2025-02-14 22:17:37,Dhaka Call Centre,Email,Dhaka,Nusrat Rahman,Payment Issue,13,Delayed,Negative,Dhaka,5,2
+CALL-000479,2025-02-14 23:33:22,Khulna Call Centre,Inbound Call,Khulna,Nusrat Mia,Technical Support,6,Near SLA,Negative,Khulna,3,2
+CALL-004498,2025-02-14 23:43:28,Khulna Call Centre,Inbound Call,Khulna,Mim Khan,Payment Issue,3,Within SLA,Neutral,Khulna,1,2
+CALL-004378,2025-02-15 03:26:19,Sylhet Call Centre,Inbound Call,Sylhet,Nusrat Kabir,Account Access,6,Near SLA,Negative,Sylhet,9,2
+CALL-003574,2025-02-15 06:25:46,Mymensingh Call Centre,Inbound Call,Mymensingh,Rahim Khan,General Inquiry,3,Within SLA,Positive,Mymensingh,17,4
+CALL-000985,2025-02-15 06:55:42,Rajshahi Call Centre,Inbound Call,Rajshahi,Karim Hossain,Payment Issue,7,Near SLA,Negative,Rajshahi,3,1
+CALL-001024,2025-02-16 00:47:46,Mymensingh Call Centre,Inbound Call,Mymensingh,Hasan Mia,Order Status,7,Near SLA,Negative,Mymensingh,20,2
+CALL-002124,2025-02-16 01:11:42,Sylhet Call Centre,Web Chat,Sylhet,Nadia Ahmed,Product Information,9,Near SLA,Neutral,Sylhet,15,4
+CALL-003772,2025-02-16 13:58:53,Khulna Call Centre,Inbound Call,Khulna,Lamia Rahman,Complaint,7,Near SLA,Negative,Khulna,4,3
+CALL-002792,2025-02-16 15:51:04,Chattogram Call Centre,Web Chat,Chattogram,Ayesha Uddin,Billing Question,6,Near SLA,Positive,Chattogram,7,4
+CALL-002808,2025-02-16 16:10:54,Khulna Call Centre,Inbound Call,Khulna,Sakib Akter,Refund Request,6,Near SLA,Positive,Khulna,17,5
+CALL-000690,2025-02-16 17:04:11,Chattogram Call Centre,Inbound Call,Chattogram,Sakib Ahmed,Billing Question,9,Near SLA,Negative,Chattogram,3,2
+CALL-004129,2025-02-16 23:27:28,Sylhet Call Centre,Inbound Call,Sylhet,Mim Uddin,Payment Issue,4,Within SLA,Positive,Sylhet,7,4
+CALL-004321,2025-02-17 02:33:48,Rajshahi Call Centre,Outbound Call,Rajshahi,Mahi Mia,General Inquiry,1,Within SLA,Positive,Rajshahi,8,4
+CALL-004928,2025-02-17 05:10:41,Barishal Call Centre,Inbound Call,Barishal,Nadia Islam,Refund Request,2,Within SLA,Neutral,Barishal,7,3
+CALL-001061,2025-02-17 11:04:33,Barishal Call Centre,Inbound Call,Barishal,Ayesha Islam,Payment Issue,1,Within SLA,Positive,Barishal,14,4
+CALL-003387,2025-02-17 12:20:23,Khulna Call Centre,Inbound Call,Khulna,Arif Khan,Service Cancellation,7,Near SLA,Positive,Khulna,2,4
+CALL-002893,2025-02-17 15:52:03,Barishal Call Centre,Inbound Call,Barishal,Tania Rahman,Payment Issue,4,Within SLA,Neutral,Barishal,23,3
+CALL-001835,2025-02-17 19:37:59,Sylhet Call Centre,Inbound Call,Sylhet,Farhan Sarker,Account Access,7,Near SLA,Negative,Sylhet,10,4
+CALL-000323,2025-02-17 20:41:54,Barishal Call Centre,Outbound Call,Barishal,Imran Rahman,Account Access,3,Within SLA,Neutral,Barishal,23,3
+CALL-003687,2025-02-17 21:31:26,Mymensingh Call Centre,Inbound Call,Mymensingh,Hasan Ahmed,Complaint,11,Delayed,Neutral,Mymensingh,5,3
+CALL-003845,2025-02-18 01:16:25,Khulna Call Centre,Outbound Call,Khulna,Karim Chowdhury,Technical Support,17,Delayed,Negative,Khulna,8,2
+CALL-000943,2025-02-18 05:21:40,Barishal Call Centre,Outbound Call,Barishal,Farhan Rahman,Product Information,5,Within SLA,Positive,Barishal,16,5
+CALL-000533,2025-02-18 10:10:39,Rangpur Call Centre,Web Chat,Rangpur,Tanvir Rahman,General Inquiry,6,Near SLA,Positive,Rangpur,1,5
+CALL-002551,2025-02-18 11:34:51,Sylhet Call Centre,Web Chat,Sylhet,Fahim Sarker,General Inquiry,6,Near SLA,Negative,Sylhet,36,2
+CALL-004005,2025-02-18 21:55:56,Sylhet Call Centre,Inbound Call,Sylhet,Nadia Akter,Complaint,6,Near SLA,Negative,Sylhet,19,3
+CALL-001742,2025-02-19 07:52:26,Chattogram Call Centre,Outbound Call,Chattogram,Farhan Rahman,Complaint,13,Delayed,Negative,Chattogram,12,2
+CALL-003474,2025-02-19 08:33:43,Dhaka Call Centre,Inbound Call,Dhaka,Ayesha Mahmud,Account Access,7,Near SLA,Neutral,Dhaka,5,4
+CALL-004315,2025-02-19 09:36:13,Khulna Call Centre,Inbound Call,Khulna,Hasan Sarker,General Inquiry,1,Within SLA,Neutral,Khulna,1,3
+CALL-002710,2025-02-19 11:04:05,Rangpur Call Centre,Outbound Call,Rangpur,Mahi Uddin,Service Cancellation,4,Within SLA,Neutral,Rangpur,1,4
+CALL-000595,2025-02-19 16:55:39,Chattogram Call Centre,Inbound Call,Chattogram,Sumaiya Akter,Service Cancellation,7,Near SLA,Neutral,Chattogram,7,4
+CALL-004108,2025-02-19 20:24:46,Dhaka Call Centre,Inbound Call,Dhaka,Sakib Ahmed,Technical Support,11,Delayed,Negative,Dhaka,9,1
+CALL-002035,2025-02-19 23:10:48,Barishal Call Centre,Outbound Call,Barishal,Ayesha Islam,Refund Request,2,Within SLA,Positive,Barishal,2,5
+CALL-004592,2025-02-20 02:01:48,Sylhet Call Centre,Inbound Call,Sylhet,Sakib Uddin,General Inquiry,11,Delayed,Negative,Sylhet,24,2
+CALL-002888,2025-02-20 05:14:03,Mymensingh Call Centre,Inbound Call,Mymensingh,Tanvir Mahmud,Service Cancellation,1,Within SLA,Positive,Mymensingh,17,4
+CALL-000355,2025-02-20 06:02:27,Rangpur Call Centre,Outbound Call,Rangpur,Sumaiya Islam,General Inquiry,3,Within SLA,Neutral,Rangpur,24,4
+CALL-000996,2025-02-20 07:09:20,Rajshahi Call Centre,Inbound Call,Rajshahi,Rafi Mahmud,Account Access,2,Within SLA,Positive,Rajshahi,7,5
+CALL-002462,2025-02-21 00:49:12,Mymensingh Call Centre,Inbound Call,Mymensingh,Sadia Uddin,Technical Support,7,Near SLA,Neutral,Mymensingh,17,5
+CALL-002287,2025-02-21 04:13:10,Barishal Call Centre,Inbound Call,Barishal,Imran Hossain,Service Cancellation,3,Within SLA,Neutral,Barishal,1,3
+CALL-000545,2025-02-21 04:23:21,Sylhet Call Centre,Outbound Call,Sylhet,Rafi Uddin,Product Information,3,Within SLA,Positive,Sylhet,15,5
+CALL-001829,2025-02-21 04:26:15,Rajshahi Call Centre,Inbound Call,Rajshahi,Mim Sarker,Payment Issue,3,Within SLA,Positive,Rajshahi,8,4
+CALL-002960,2025-02-21 06:11:30,Sylhet Call Centre,Inbound Call,Sylhet,Sadia Mia,Payment Issue,7,Near SLA,Positive,Sylhet,11,5
+CALL-002355,2025-02-21 08:41:17,Khulna Call Centre,Inbound Call,Khulna,Nadia Kabir,Payment Issue,6,Near SLA,Positive,Khulna,8,5
+CALL-004336,2025-02-21 14:57:56,Rangpur Call Centre,Web Chat,Rangpur,Arif Chowdhury,Complaint,17,Delayed,Negative,Rangpur,16,1
+CALL-003956,2025-02-21 15:45:58,Mymensingh Call Centre,Inbound Call,Mymensingh,Rafi Mahmud,Order Status,4,Within SLA,Neutral,Mymensingh,24,3
+CALL-000992,2025-02-21 15:50:18,Rangpur Call Centre,Inbound Call,Rangpur,Hasan Mahmud,Product Information,6,Near SLA,Neutral,Rangpur,10,4
+CALL-003786,2025-02-21 16:05:44,Mymensingh Call Centre,Inbound Call,Mymensingh,Nusrat Sarker,Billing Question,1,Within SLA,Positive,Mymensingh,4,4
+CALL-000662,2025-02-21 16:37:51,Khulna Call Centre,Inbound Call,Khulna,Farhan Rahman,General Inquiry,10,Near SLA,Positive,Khulna,7,5
+CALL-004853,2025-02-21 18:30:14,Khulna Call Centre,Inbound Call,Khulna,Mim Uddin,Service Cancellation,1,Within SLA,Positive,Khulna,1,3
+CALL-000022,2025-02-22 07:56:13,Rangpur Call Centre,Web Chat,Rangpur,Ayesha Hossain,Billing Question,3,Within SLA,Neutral,Rangpur,23,4
+CALL-000155,2025-02-22 14:39:43,Chattogram Call Centre,Outbound Call,Chattogram,Karim Sarker,Technical Support,5,Within SLA,Positive,Chattogram,3,4
+CALL-000949,2025-02-22 23:43:58,Rajshahi Call Centre,Email,Rajshahi,Mim Mia,Technical Support,14,Delayed,Neutral,Rajshahi,20,3
+CALL-002625,2025-02-23 05:48:28,Chattogram Call Centre,Web Chat,Chattogram,Rafi Ahmed,Payment Issue,3,Within SLA,Positive,Chattogram,8,5
+CALL-000613,2025-02-23 06:03:40,Chattogram Call Centre,Inbound Call,Chattogram,Mahi Islam,Account Access,2,Within SLA,Positive,Chattogram,18,5
+CALL-001085,2025-02-23 21:48:13,Barishal Call Centre,Inbound Call,Barishal,Imran Chowdhury,Account Access,6,Near SLA,Negative,Barishal,21,2
+CALL-003320,2025-02-23 21:50:51,Rangpur Call Centre,Outbound Call,Rangpur,Farhan Mia,Refund Request,2,Within SLA,Positive,Rangpur,3,5
+CALL-001564,2025-02-23 22:43:49,Khulna Call Centre,Inbound Call,Khulna,Tanvir Islam,Service Cancellation,4,Within SLA,Positive,Khulna,17,5
+CALL-002173,2025-02-24 05:12:26,Barishal Call Centre,Outbound Call,Barishal,Fahim Kabir,Service Cancellation,6,Near SLA,Neutral,Barishal,3,3
+CALL-004469,2025-02-24 06:21:22,Khulna Call Centre,Outbound Call,Khulna,Imran Sarker,Technical Support,13,Delayed,Negative,Khulna,20,1
+CALL-000731,2025-02-24 12:37:55,Sylhet Call Centre,Inbound Call,Sylhet,Mahi Chowdhury,Complaint,6,Near SLA,Positive,Sylhet,3,4
+CALL-002018,2025-02-24 15:17:22,Mymensingh Call Centre,Outbound Call,Mymensingh,Ayesha Uddin,Billing Question,9,Near SLA,Negative,Mymensingh,5,2
+CALL-003216,2025-02-24 22:32:51,Mymensingh Call Centre,Outbound Call,Mymensingh,Ayesha Chowdhury,Product Information,6,Near SLA,Neutral,Mymensingh,23,3
+CALL-002495,2025-02-25 00:57:49,Mymensingh Call Centre,Outbound Call,Mymensingh,Tania Chowdhury,Account Access,2,Within SLA,Positive,Mymensingh,7,4
+CALL-002039,2025-02-25 09:25:56,Barishal Call Centre,Outbound Call,Barishal,Arif Ahmed,Complaint,8,Near SLA,Negative,Barishal,6,2
+CALL-002562,2025-02-25 10:44:51,Dhaka Call Centre,Inbound Call,Dhaka,Farhan Khan,Refund Request,13,Delayed,Neutral,Dhaka,9,3
+CALL-002205,2025-02-25 16:20:33,Sylhet Call Centre,Inbound Call,Sylhet,Imran Ahmed,Complaint,11,Delayed,Positive,Sylhet,18,4
+CALL-000711,2025-02-25 22:32:57,Chattogram Call Centre,Outbound Call,Chattogram,Farhan Ahmed,Service Cancellation,5,Within SLA,Negative,Chattogram,18,2
+CALL-000893,2025-02-26 02:44:47,Barishal Call Centre,Email,Barishal,Tanvir Islam,Technical Support,24,Delayed,Negative,Barishal,8,1
+CALL-004304,2025-02-26 04:20:42,Khulna Call Centre,Inbound Call,Khulna,Rafi Rahman,Technical Support,8,Near SLA,Neutral,Khulna,18,3
+CALL-003677,2025-02-26 04:52:00,Rajshahi Call Centre,Inbound Call,Rajshahi,Mim Rahman,Product Information,5,Within SLA,Neutral,Rajshahi,10,3
+CALL-002776,2025-02-26 10:41:12,Rajshahi Call Centre,Inbound Call,Rajshahi,Rafi Khan,Complaint,10,Near SLA,Neutral,Rajshahi,8,4
+CALL-004629,2025-02-26 14:04:44,Rajshahi Call Centre,Inbound Call,Rajshahi,Sumaiya Akter,Technical Support,6,Near SLA,Neutral,Rajshahi,15,3
+CALL-004232,2025-02-26 17:09:24,Chattogram Call Centre,Outbound Call,Chattogram,Nusrat Akter,Product Information,1,Within SLA,Positive,Chattogram,28,5
+CALL-004483,2025-02-26 17:40:59,Mymensingh Call Centre,Outbound Call,Mymensingh,Fahim Mahmud,Complaint,17,Delayed,Negative,Mymensingh,1,2
+CALL-001330,2025-02-26 19:37:27,Chattogram Call Centre,Outbound Call,Chattogram,Nusrat Sarker,Service Cancellation,17,Delayed,Neutral,Chattogram,34,4
+CALL-002990,2025-02-27 03:16:40,Chattogram Call Centre,Inbound Call,Chattogram,Tanvir Chowdhury,Refund Request,3,Within SLA,Positive,Chattogram,8,4
+CALL-003145,2025-02-27 07:34:35,Rangpur Call Centre,Web Chat,Rangpur,Mahi Islam,Complaint,5,Within SLA,Positive,Rangpur,13,4
+CALL-000274,2025-02-27 11:10:50,Khulna Call Centre,Inbound Call,Khulna,Mahi Ahmed,Complaint,8,Near SLA,Neutral,Khulna,9,4
+CALL-000019,2025-02-27 15:45:05,Rajshahi Call Centre,Inbound Call,Rajshahi,Arif Sarker,Service Cancellation,3,Within SLA,Neutral,Rajshahi,7,4
+CALL-004246,2025-02-27 18:05:04,Khulna Call Centre,Inbound Call,Khulna,Mim Sarker,Product Information,8,Near SLA,Neutral,Khulna,5,2
+CALL-002723,2025-02-27 18:22:41,Khulna Call Centre,Inbound Call,Khulna,Nadia Mahmud,Account Access,2,Within SLA,Positive,Khulna,19,5
+CALL-000991,2025-02-27 21:10:45,Rajshahi Call Centre,Outbound Call,Rajshahi,Lamia Ahmed,Account Access,6,Near SLA,Neutral,Rajshahi,2,4
+CALL-003799,2025-02-28 04:40:35,Chattogram Call Centre,Web Chat,Chattogram,Nusrat Kabir,Payment Issue,2,Within SLA,Positive,Chattogram,14,4
+CALL-004215,2025-02-28 11:14:06,Rajshahi Call Centre,Outbound Call,Rajshahi,Jannat Akter,Service Cancellation,9,Near SLA,Positive,Rajshahi,8,4
+CALL-004965,2025-02-28 12:28:13,Mymensingh Call Centre,Outbound Call,Mymensingh,Rafi Islam,Payment Issue,3,Within SLA,Positive,Mymensingh,7,4
+CALL-004406,2025-02-28 13:27:47,Rajshahi Call Centre,Inbound Call,Rajshahi,Sumaiya Mahmud,Billing Question,1,Within SLA,Positive,Rajshahi,8,5
+CALL-003931,2025-02-28 16:51:55,Chattogram Call Centre,Outbound Call,Chattogram,Tanvir Chowdhury,Product Information,2,Within SLA,Positive,Chattogram,10,5
+CALL-000652,2025-02-28 20:28:41,Chattogram Call Centre,Email,Chattogram,Nadia Khan,Order Status,18,Delayed,Negative,Chattogram,1,1
+CALL-000455,2025-03-01 09:06:37,Barishal Call Centre,Outbound Call,Barishal,Sadia Mahmud,Refund Request,3,Within SLA,Positive,Barishal,11,5
+CALL-000366,2025-03-02 00:08:22,Chattogram Call Centre,Outbound Call,Chattogram,Tania Sarker,General Inquiry,2,Within SLA,Positive,Chattogram,17,3
+CALL-003190,2025-03-02 00:29:33,Chattogram Call Centre,Outbound Call,Chattogram,Hasan Mahmud,Product Information,3,Within SLA,Positive,Chattogram,9,5
+CALL-004539,2025-03-02 09:11:32,Chattogram Call Centre,Inbound Call,Chattogram,Hasan Mahmud,Service Cancellation,2,Within SLA,Negative,Chattogram,6,2
+CALL-001373,2025-03-02 15:05:31,Mymensingh Call Centre,Email,Mymensingh,Mahi Mia,Product Information,10,Near SLA,Positive,Mymensingh,5,4
+CALL-002358,2025-03-02 15:53:38,Mymensingh Call Centre,Web Chat,Mymensingh,Sumaiya Ahmed,Product Information,4,Within SLA,Neutral,Mymensingh,17,5
+CALL-003183,2025-03-03 00:41:04,Khulna Call Centre,Web Chat,Khulna,Tanvir Hossain,Product Information,5,Within SLA,Neutral,Khulna,1,5
+CALL-003155,2025-03-03 04:51:53,Rajshahi Call Centre,Inbound Call,Rajshahi,Arif Mia,Order Status,5,Within SLA,Negative,Rajshahi,11,1
+CALL-002369,2025-03-03 05:38:37,Dhaka Call Centre,Inbound Call,Dhaka,Farhan Ahmed,Order Status,2,Within SLA,Neutral,Dhaka,15,3
+CALL-004624,2025-03-03 08:35:58,Khulna Call Centre,Inbound Call,Khulna,Mim Rahman,Account Access,2,Within SLA,Neutral,Khulna,9,4
+CALL-003430,2025-03-03 09:19:03,Dhaka Call Centre,Inbound Call,Dhaka,Tania Akter,General Inquiry,9,Near SLA,Positive,Dhaka,3,4
+CALL-003077,2025-03-03 11:24:59,Mymensingh Call Centre,Outbound Call,Mymensingh,Jannat Uddin,General Inquiry,8,Near SLA,Negative,Mymensingh,13,4
+CALL-000400,2025-03-03 13:53:05,Mymensingh Call Centre,Inbound Call,Mymensingh,Sumaiya Hossain,Product Information,0,Within SLA,Negative,Mymensingh,16,1
+CALL-004446,2025-03-03 18:35:55,Khulna Call Centre,Inbound Call,Khulna,Sakib Rahman,Complaint,8,Near SLA,Neutral,Khulna,12,4
+CALL-001405,2025-03-03 20:57:34,Khulna Call Centre,Outbound Call,Khulna,Tania Akter,Billing Question,5,Within SLA,Positive,Khulna,23,4
+CALL-001315,2025-03-03 21:23:37,Mymensingh Call Centre,Inbound Call,Mymensingh,Rahim Ahmed,Billing Question,4,Within SLA,Neutral,Mymensingh,9,4
+CALL-004929,2025-03-03 23:53:50,Khulna Call Centre,Outbound Call,Khulna,Imran Mahmud,Order Status,1,Within SLA,Positive,Khulna,17,5
+CALL-003322,2025-03-04 06:05:50,Sylhet Call Centre,Inbound Call,Sylhet,Rahim Islam,Payment Issue,7,Near SLA,Neutral,Sylhet,2,4
+CALL-003910,2025-03-04 07:48:55,Sylhet Call Centre,Web Chat,Sylhet,Tanvir Chowdhury,Technical Support,6,Near SLA,Neutral,Sylhet,4,3
+CALL-001457,2025-03-04 11:21:02,Dhaka Call Centre,Email,Dhaka,Sakib Uddin,Order Status,17,Delayed,Negative,Dhaka,13,1
+CALL-001599,2025-03-04 11:41:09,Sylhet Call Centre,Inbound Call,Sylhet,Hasan Islam,Service Cancellation,8,Near SLA,Positive,Sylhet,7,5
+CALL-003842,2025-03-04 12:54:12,Barishal Call Centre,Outbound Call,Barishal,Jannat Uddin,Payment Issue,6,Near SLA,Positive,Barishal,16,5
+CALL-000849,2025-03-04 14:44:21,Barishal Call Centre,Inbound Call,Barishal,Ayesha Rahman,Refund Request,8,Near SLA,Neutral,Barishal,5,5
+CALL-003472,2025-03-04 17:15:52,Rangpur Call Centre,Inbound Call,Rangpur,Mahi Mia,Account Access,9,Near SLA,Negative,Rangpur,10,3
+CALL-004081,2025-03-04 20:53:39,Dhaka Call Centre,Inbound Call,Dhaka,Jannat Islam,Billing Question,1,Within SLA,Positive,Dhaka,17,5
+CALL-002839,2025-03-04 22:44:44,Chattogram Call Centre,Outbound Call,Chattogram,Arif Kabir,Technical Support,4,Within SLA,Positive,Chattogram,11,4
+CALL-004203,2025-03-05 00:35:15,Chattogram Call Centre,Inbound Call,Chattogram,Fahim Hossain,General Inquiry,1,Within SLA,Positive,Chattogram,9,4
+CALL-004175,2025-03-05 02:46:14,Sylhet Call Centre,Outbound Call,Sylhet,Sadia Ahmed,Order Status,6,Near SLA,Positive,Sylhet,7,5
+CALL-000829,2025-03-05 05:26:50,Chattogram Call Centre,Outbound Call,Chattogram,Tanvir Rahman,Product Information,3,Within SLA,Negative,Chattogram,18,2
+CALL-000290,2025-03-05 09:40:47,Sylhet Call Centre,Inbound Call,Sylhet,Nadia Mia,General Inquiry,4,Within SLA,Negative,Sylhet,6,2
+CALL-002361,2025-03-05 10:32:20,Barishal Call Centre,Inbound Call,Barishal,Arif Khan,Product Information,9,Near SLA,Positive,Barishal,5,4
+CALL-004025,2025-03-05 16:59:41,Barishal Call Centre,Inbound Call,Barishal,Farhan Ahmed,Product Information,6,Near SLA,Positive,Barishal,10,4
+CALL-001473,2025-03-05 22:53:53,Khulna Call Centre,Inbound Call,Khulna,Lamia Ahmed,Technical Support,3,Within SLA,Neutral,Khulna,25,3
+CALL-003686,2025-03-06 00:46:50,Rangpur Call Centre,Inbound Call,Rangpur,Sadia Kabir,Complaint,5,Within SLA,Positive,Rangpur,13,4
+CALL-002607,2025-03-06 02:54:30,Rangpur Call Centre,Inbound Call,Rangpur,Lamia Ahmed,Complaint,5,Within SLA,Positive,Rangpur,6,5
+CALL-004788,2025-03-06 06:38:55,Barishal Call Centre,Inbound Call,Barishal,Sakib Islam,Order Status,4,Within SLA,Negative,Barishal,6,3
+CALL-003016,2025-03-06 08:14:37,Rangpur Call Centre,Inbound Call,Rangpur,Imran Sarker,General Inquiry,7,Near SLA,Neutral,Rangpur,15,3
+CALL-000954,2025-03-06 09:01:07,Sylhet Call Centre,Outbound Call,Sylhet,Sakib Kabir,Payment Issue,1,Within SLA,Neutral,Sylhet,1,4
+CALL-001668,2025-03-06 13:44:39,Rajshahi Call Centre,Inbound Call,Rajshahi,Nusrat Sarker,Service Cancellation,3,Within SLA,Negative,Rajshahi,23,1
+CALL-003573,2025-03-07 03:15:45,Mymensingh Call Centre,Inbound Call,Mymensingh,Lamia Chowdhury,Product Information,6,Near SLA,Neutral,Mymensingh,23,4
+CALL-004972,2025-03-07 04:06:01,Barishal Call Centre,Web Chat,Barishal,Lamia Khan,Technical Support,2,Within SLA,Neutral,Barishal,13,4
+CALL-000197,2025-03-07 10:37:17,Sylhet Call Centre,Inbound Call,Sylhet,Rafi Akter,General Inquiry,3,Within SLA,Positive,Sylhet,16,4
+CALL-001385,2025-03-07 10:56:18,Chattogram Call Centre,Outbound Call,Chattogram,Lamia Akter,Billing Question,13,Delayed,Negative,Chattogram,10,1
+CALL-000282,2025-03-07 16:18:39,Barishal Call Centre,Web Chat,Barishal,Ayesha Sarker,Refund Request,8,Near SLA,Positive,Barishal,7,4
+CALL-000647,2025-03-07 23:00:48,Mymensingh Call Centre,Inbound Call,Mymensingh,Mim Khan,Payment Issue,6,Near SLA,Negative,Mymensingh,10,3
+CALL-001843,2025-03-08 00:16:34,Rajshahi Call Centre,Inbound Call,Rajshahi,Imran Akter,Order Status,2,Within SLA,Neutral,Rajshahi,22,5
+CALL-003726,2025-03-08 05:03:46,Khulna Call Centre,Inbound Call,Khulna,Fahim Ahmed,Complaint,7,Near SLA,Negative,Khulna,2,3
+CALL-001138,2025-03-08 05:53:21,Rangpur Call Centre,Inbound Call,Rangpur,Tanvir Kabir,Billing Question,6,Near SLA,Neutral,Rangpur,24,4
+CALL-004704,2025-03-08 07:46:25,Rangpur Call Centre,Outbound Call,Rangpur,Hasan Sarker,Technical Support,15,Delayed,Negative,Rangpur,11,1
+CALL-002768,2025-03-08 11:08:53,Rajshahi Call Centre,Inbound Call,Rajshahi,Sadia Khan,Refund Request,3,Within SLA,Neutral,Rajshahi,16,3
+CALL-001325,2025-03-08 14:00:10,Rangpur Call Centre,Web Chat,Rangpur,Ayesha Kabir,Technical Support,7,Near SLA,Neutral,Rangpur,4,4
+CALL-004146,2025-03-08 21:21:17,Chattogram Call Centre,Email,Chattogram,Tania Rahman,Complaint,22,Delayed,Negative,Chattogram,5,2
+CALL-002978,2025-03-08 22:26:22,Sylhet Call Centre,Email,Sylhet,Sumaiya Ahmed,General Inquiry,11,Delayed,Negative,Sylhet,1,3
+CALL-004063,2025-03-08 23:01:07,Dhaka Call Centre,Inbound Call,Dhaka,Nusrat Mia,Billing Question,5,Within SLA,Positive,Dhaka,9,4
+CALL-001588,2025-03-08 23:17:45,Dhaka Call Centre,Inbound Call,Dhaka,Sakib Mahmud,Refund Request,16,Delayed,Negative,Dhaka,10,2
+CALL-002140,2025-03-09 05:37:21,Khulna Call Centre,Inbound Call,Khulna,Mahi Islam,Technical Support,10,Near SLA,Positive,Khulna,13,4
+CALL-000238,2025-03-09 09:16:24,Barishal Call Centre,Inbound Call,Barishal,Lamia Islam,Order Status,1,Within SLA,Positive,Barishal,16,5
+CALL-004370,2025-03-09 15:44:07,Dhaka Call Centre,Inbound Call,Dhaka,Karim Chowdhury,Order Status,1,Within SLA,Positive,Dhaka,13,5
+CALL-000419,2025-03-09 17:59:44,Rajshahi Call Centre,Outbound Call,Rajshahi,Hasan Uddin,General Inquiry,9,Near SLA,Neutral,Rajshahi,10,4
+CALL-001205,2025-03-09 23:12:34,Rajshahi Call Centre,Inbound Call,Rajshahi,Nadia Uddin,Billing Question,6,Near SLA,Positive,Rajshahi,7,4
+CALL-004034,2025-03-10 06:34:45,Rangpur Call Centre,Inbound Call,Rangpur,Sakib Rahman,Order Status,3,Within SLA,Positive,Rangpur,1,3
+CALL-003762,2025-03-10 08:32:30,Rajshahi Call Centre,Web Chat,Rajshahi,Rahim Mia,Service Cancellation,0,Within SLA,Positive,Rajshahi,1,4
+CALL-003550,2025-03-10 20:44:12,Sylhet Call Centre,Inbound Call,Sylhet,Mim Kabir,Technical Support,21,Delayed,Negative,Sylhet,10,2
+CALL-004243,2025-03-11 09:06:16,Rangpur Call Centre,Inbound Call,Rangpur,Farhan Rahman,Complaint,7,Near SLA,Neutral,Rangpur,4,3
+CALL-002943,2025-03-11 11:18:16,Dhaka Call Centre,Inbound Call,Dhaka,Rahim Khan,General Inquiry,1,Within SLA,Positive,Dhaka,17,4
+CALL-002165,2025-03-11 18:09:48,Chattogram Call Centre,Email,Chattogram,Ayesha Chowdhury,Product Information,7,Near SLA,Neutral,Chattogram,11,3
+CALL-004316,2025-03-11 20:18:42,Barishal Call Centre,Outbound Call,Barishal,Mahi Mahmud,Billing Question,3,Within SLA,Positive,Barishal,4,3
+CALL-000379,2025-03-11 22:11:35,Barishal Call Centre,Inbound Call,Barishal,Jannat Ahmed,Order Status,2,Within SLA,Neutral,Barishal,40,4
+CALL-000915,2025-03-12 09:25:50,Khulna Call Centre,Inbound Call,Khulna,Tanvir Mia,Refund Request,8,Near SLA,Neutral,Khulna,5,3
+CALL-002585,2025-03-12 10:39:28,Chattogram Call Centre,Inbound Call,Chattogram,Tania Islam,Account Access,1,Within SLA,Neutral,Chattogram,5,3
+CALL-000598,2025-03-12 13:18:49,Mymensingh Call Centre,Inbound Call,Mymensingh,Sadia Islam,Account Access,3,Within SLA,Neutral,Mymensingh,10,3
+CALL-001446,2025-03-12 13:38:11,Sylhet Call Centre,Outbound Call,Sylhet,Sumaiya Islam,Complaint,2,Within SLA,Positive,Sylhet,11,5
+CALL-000519,2025-03-12 14:20:28,Sylhet Call Centre,Inbound Call,Sylhet,Arif Akter,Order Status,10,Near SLA,Negative,Sylhet,6,2
+CALL-000433,2025-03-12 15:58:45,Barishal Call Centre,Inbound Call,Barishal,Hasan Khan,Account Access,2,Within SLA,Neutral,Barishal,7,4
+CALL-004176,2025-03-12 21:09:12,Sylhet Call Centre,Outbound Call,Sylhet,Mahi Mia,Product Information,4,Within SLA,Positive,Sylhet,3,4
+CALL-002508,2025-03-13 05:09:01,Mymensingh Call Centre,Inbound Call,Mymensingh,Mim Kabir,Complaint,5,Within SLA,Positive,Mymensingh,8,4
+CALL-003468,2025-03-13 05:35:12,Rangpur Call Centre,Web Chat,Rangpur,Rafi Mia,Account Access,6,Near SLA,Positive,Rangpur,15,4
+CALL-002143,2025-03-13 05:52:59,Khulna Call Centre,Web Chat,Khulna,Karim Uddin,Service Cancellation,5,Within SLA,Positive,Khulna,16,5
+CALL-001725,2025-03-13 16:32:36,Mymensingh Call Centre,Outbound Call,Mymensingh,Mahi Uddin,Complaint,16,Delayed,Negative,Mymensingh,3,2
+CALL-001023,2025-03-13 16:53:20,Chattogram Call Centre,Inbound Call,Chattogram,Sadia Akter,Payment Issue,9,Near SLA,Positive,Chattogram,7,4
+CALL-000844,2025-03-13 18:24:06,Mymensingh Call Centre,Email,Mymensingh,Nadia Chowdhury,Account Access,22,Delayed,Negative,Mymensingh,17,2
+CALL-001708,2025-03-13 18:50:58,Dhaka Call Centre,Outbound Call,Dhaka,Sakib Sarker,Complaint,7,Near SLA,Negative,Dhaka,5,2
+CALL-003810,2025-03-13 20:38:34,Mymensingh Call Centre,Inbound Call,Mymensingh,Nusrat Uddin,Service Cancellation,2,Within SLA,Neutral,Mymensingh,14,4
+CALL-003250,2025-03-13 21:11:55,Mymensingh Call Centre,Outbound Call,Mymensingh,Rahim Akter,Technical Support,11,Delayed,Negative,Mymensingh,16,2
+CALL-001783,2025-03-14 04:59:55,Mymensingh Call Centre,Web Chat,Mymensingh,Nadia Mia,Account Access,2,Within SLA,Positive,Mymensingh,10,4
+CALL-003345,2025-03-14 13:28:44,Chattogram Call Centre,Email,Chattogram,Tanvir Khan,Complaint,7,Near SLA,Neutral,Chattogram,13,4
+CALL-004388,2025-03-14 16:54:06,Rangpur Call Centre,Outbound Call,Rangpur,Nadia Kabir,General Inquiry,12,Delayed,Negative,Rangpur,4,3
+CALL-000980,2025-03-14 17:51:28,Rajshahi Call Centre,Inbound Call,Rajshahi,Jannat Sarker,Product Information,10,Near SLA,Neutral,Rajshahi,3,3
+CALL-001214,2025-03-14 19:55:18,Sylhet Call Centre,Inbound Call,Sylhet,Mahi Akter,Refund Request,2,Within SLA,Negative,Sylhet,9,2
+CALL-004569,2025-03-14 21:51:32,Barishal Call Centre,Inbound Call,Barishal,Tanvir Kabir,Technical Support,5,Within SLA,Positive,Barishal,21,4
+CALL-003935,2025-03-15 00:48:34,Mymensingh Call Centre,Inbound Call,Mymensingh,Fahim Sarker,Product Information,1,Within SLA,Positive,Mymensingh,5,5
+CALL-000310,2025-03-15 01:55:27,Barishal Call Centre,Inbound Call,Barishal,Tanvir Rahman,Account Access,4,Within SLA,Neutral,Barishal,20,3
+CALL-003261,2025-03-15 02:06:08,Khulna Call Centre,Inbound Call,Khulna,Nusrat Akter,Account Access,1,Within SLA,Positive,Khulna,14,3
+CALL-000584,2025-03-15 03:28:27,Chattogram Call Centre,Outbound Call,Chattogram,Farhan Akter,Technical Support,5,Within SLA,Positive,Chattogram,21,5
+CALL-004352,2025-03-15 05:31:30,Rangpur Call Centre,Web Chat,Rangpur,Fahim Akter,General Inquiry,6,Near SLA,Positive,Rangpur,7,5
+CALL-004235,2025-03-15 08:05:56,Khulna Call Centre,Inbound Call,Khulna,Hasan Akter,General Inquiry,1,Within SLA,Positive,Khulna,8,5
+CALL-003679,2025-03-15 16:48:32,Barishal Call Centre,Inbound Call,Barishal,Jannat Rahman,Refund Request,3,Within SLA,Positive,Barishal,10,4
+CALL-000080,2025-03-16 01:13:06,Barishal Call Centre,Inbound Call,Barishal,Lamia Islam,Technical Support,8,Near SLA,Negative,Barishal,3,2
+CALL-000322,2025-03-16 02:53:23,Barishal Call Centre,Inbound Call,Barishal,Jannat Rahman,General Inquiry,5,Within SLA,Positive,Barishal,10,5
+CALL-003769,2025-03-16 08:25:59,Khulna Call Centre,Web Chat,Khulna,Hasan Mia,General Inquiry,14,Delayed,Negative,Khulna,2,2
+CALL-002879,2025-03-16 09:42:20,Rajshahi Call Centre,Outbound Call,Rajshahi,Sakib Rahman,Order Status,5,Within SLA,Positive,Rajshahi,8,4
+CALL-001268,2025-03-16 11:54:06,Rangpur Call Centre,Web Chat,Rangpur,Ayesha Ahmed,Product Information,3,Within SLA,Positive,Rangpur,27,4
+CALL-002302,2025-03-16 12:53:30,Dhaka Call Centre,Inbound Call,Dhaka,Nusrat Ahmed,Technical Support,7,Near SLA,Positive,Dhaka,33,5
+CALL-004478,2025-03-16 19:56:17,Rajshahi Call Centre,Web Chat,Rajshahi,Jannat Ahmed,Service Cancellation,5,Within SLA,Positive,Rajshahi,6,4
+CALL-002609,2025-03-17 03:17:58,Khulna Call Centre,Inbound Call,Khulna,Nadia Uddin,Service Cancellation,1,Within SLA,Neutral,Khulna,6,4
+CALL-004441,2025-03-17 04:01:43,Rajshahi Call Centre,Outbound Call,Rajshahi,Ayesha Khan,Product Information,5,Within SLA,Neutral,Rajshahi,10,4
+CALL-000184,2025-03-17 08:27:05,Barishal Call Centre,Inbound Call,Barishal,Lamia Chowdhury,Account Access,10,Near SLA,Negative,Barishal,4,1
+CALL-000517,2025-03-17 09:00:40,Dhaka Call Centre,Inbound Call,Dhaka,Tanvir Khan,Refund Request,0,Within SLA,Positive,Dhaka,22,4
+CALL-001108,2025-03-17 19:19:06,Barishal Call Centre,Inbound Call,Barishal,Fahim Hossain,Product Information,7,Near SLA,Positive,Barishal,11,3
+CALL-002239,2025-03-17 20:50:35,Chattogram Call Centre,Inbound Call,Chattogram,Imran Mahmud,Product Information,2,Within SLA,Neutral,Chattogram,14,4
+CALL-000129,2025-03-17 21:09:28,Chattogram Call Centre,Outbound Call,Chattogram,Nusrat Akter,Refund Request,5,Within SLA,Neutral,Chattogram,21,4
+CALL-001702,2025-03-18 00:53:52,Chattogram Call Centre,Inbound Call,Chattogram,Sumaiya Sarker,Billing Question,10,Near SLA,Neutral,Chattogram,7,3
+CALL-001533,2025-03-18 02:35:16,Dhaka Call Centre,Outbound Call,Dhaka,Rafi Ahmed,Billing Question,6,Near SLA,Neutral,Dhaka,10,3
+CALL-002866,2025-03-18 07:21:50,Chattogram Call Centre,Outbound Call,Chattogram,Tanvir Khan,Product Information,6,Near SLA,Positive,Chattogram,30,5
+CALL-000640,2025-03-18 08:38:39,Rangpur Call Centre,Inbound Call,Rangpur,Mim Islam,General Inquiry,10,Near SLA,Positive,Rangpur,4,4
+CALL-004898,2025-03-18 12:43:28,Khulna Call Centre,Web Chat,Khulna,Jannat Chowdhury,Order Status,1,Within SLA,Positive,Khulna,19,4
+CALL-000303,2025-03-19 01:58:28,Barishal Call Centre,Email,Barishal,Farhan Rahman,Order Status,15,Delayed,Positive,Barishal,12,4
+CALL-002717,2025-03-19 08:05:35,Sylhet Call Centre,Outbound Call,Sylhet,Lamia Chowdhury,Service Cancellation,5,Within SLA,Positive,Sylhet,20,4
+CALL-002721,2025-03-19 10:05:42,Sylhet Call Centre,Inbound Call,Sylhet,Tania Ahmed,Billing Question,5,Within SLA,Positive,Sylhet,4,4
+CALL-004720,2025-03-19 13:02:24,Khulna Call Centre,Web Chat,Khulna,Hasan Sarker,Billing Question,3,Within SLA,Positive,Khulna,7,4
+CALL-004044,2025-03-19 14:06:00,Chattogram Call Centre,Inbound Call,Chattogram,Nusrat Sarker,Payment Issue,4,Within SLA,Positive,Chattogram,5,4
+CALL-001998,2025-03-19 17:05:01,Rangpur Call Centre,Inbound Call,Rangpur,Rahim Hossain,Billing Question,5,Within SLA,Neutral,Rangpur,13,3
+CALL-004381,2025-03-19 19:14:15,Rajshahi Call Centre,Web Chat,Rajshahi,Nadia Islam,Refund Request,5,Within SLA,Negative,Rajshahi,1,3
+CALL-001990,2025-03-19 22:20:15,Khulna Call Centre,Email,Khulna,Mim Mahmud,Service Cancellation,16,Delayed,Negative,Khulna,15,3
+CALL-002409,2025-03-19 23:28:40,Khulna Call Centre,Web Chat,Khulna,Jannat Uddin,Account Access,1,Within SLA,Neutral,Khulna,29,3
+CALL-003607,2025-03-19 23:56:53,Khulna Call Centre,Inbound Call,Khulna,Mahi Khan,Billing Question,4,Within SLA,Positive,Khulna,30,5
+CALL-000871,2025-03-20 00:54:31,Dhaka Call Centre,Inbound Call,Dhaka,Arif Mahmud,Refund Request,10,Near SLA,Neutral,Dhaka,16,4

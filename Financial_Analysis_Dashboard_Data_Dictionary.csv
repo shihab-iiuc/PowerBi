@@ -1,0 +1,36 @@
+Column,Purpose
+Order ID,Unique transaction identifier
+Order Date,Order transaction date
+Ship Date,Shipment date
+Region,Geographic region
+City,Customer city
+Country,Country
+Customer ID,Unique customer identifier
+Customer Name,Customer display name
+Customer Type,Customer type based on segment
+Segment,Consumer/SMB/Enterprise/Government
+Product ID,Unique product identifier
+Product Name,Product name
+Product Category,Main product category
+Product Subcategory,Detailed product group
+Salesperson ID,Unique salesperson identifier
+Salesperson Name,Salesperson name
+Sales Team,Sales team
+Sales Channel,Online/Store/Corporate/Distributor
+Quantity,Units sold
+Unit Price,Price per unit before discount
+Gross Sales,Quantity × Unit Price
+Discount %,Discount rate
+Discount Amount,Discount value
+Sales Amount,Net sales after discount
+Unit Cost,Estimated cost per unit
+Cost Amount,Total product cost
+Profit,Sales Amount − Cost Amount
+Profit Margin %,Profit ÷ Sales Amount
+Order Status,Completed/Returned/Cancelled
+Return Quantity,Number of returned units
+Returned Amount,Estimated value of returned units
+Payment Method,Payment method
+Shipping Mode,Shipping option
+Delivery Days,Days from order to shipment
+Delivery Status,Delivered/Returned/Cancelled status
